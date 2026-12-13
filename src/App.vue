@@ -203,7 +203,7 @@ const year = new Date().getFullYear()
 
   <footer class="wrap footer">
     <a class="wordmark" href="#inicio">vitor<span>.</span></a>
-    <p>© {{ year }} Vitor André. Feito com curiosidade e código.</p>
+    <p>© {{ year }} Vitor André. Da ideia ao código.</p>
     <nav aria-label="Redes sociais">
       <a
         v-for="social in socials"

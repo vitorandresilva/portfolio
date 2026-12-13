@@ -35,7 +35,7 @@ export const projectGroups = [
       {
         name: 'FootballHub',
         image: 'pessoal/footbalhub_example.png',
-        url: 'https://footballhub-front-cq2rhamiu-vitorandresilvas-projects.vercel.app/#/',
+        url: 'https://footballhub-front.vercel.app/#/',
         category: 'Aplicação web',
         description: 'Uma aplicação que une aprendizados sobre interfaces a machine learning visando a previsão de resultados de jogos de futebol'
       }
