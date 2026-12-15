@@ -20,6 +20,7 @@ export const projectGroups = [
         name: 'Downloader',
         image: 'pessoal/downloader_example.png',
         url: 'https://downloader-project-96e6.vercel.app/',
+        repo: 'https://github.com/vitorandresilva/downloader.git',
         category: 'Aplicação web',
         description:
           'Um projeto pessoal para explorar o desenvolvimento de uma ferramenta de downloads na web.',
@@ -28,6 +29,7 @@ export const projectGroups = [
         name: 'Lamin Instalações',
         image: 'pessoal/lamin_example.png',
         url: 'https://lamin-instalacoes-dev.vercel.app/',
+        repo: 'https://github.com/vitorandresilva/lamin-instalacoes.git',
         category: 'Site institucional',
         description:
           'Um serviço digital para apresentar a Lamin Instalações e conectar seus serviços a novos clientes.',
@@ -36,8 +38,17 @@ export const projectGroups = [
         name: 'FootballHub',
         image: 'pessoal/footbalhub_example.png',
         url: 'https://footballhub-front.vercel.app/#/',
+        repo: 'https://github.com/vitorandresilva/footballHub.git',
         category: 'Aplicação web',
-        description: 'Uma aplicação que une aprendizados sobre interfaces a machine learning visando a previsão de resultados de jogos de futebol'
+        description: 'Uma aplicação que une aprendizados sobre interfaces a machine learning visando a previsão de resultados de jogos de futebol.'
+      },
+      {
+        name: 'Dataprocessor',
+        image: 'pessoal/footbalhub_example.png',
+        url:  'https://dataprocessorfrontend.vercel.app/',
+        repo: 'https://github.com/vitorandresilva/dataprocessor.git',
+        category: 'Aplicação web',
+        description: 'Um projeto acadêmico que objetiva a consulta de dados sobre a Copa do Mundo com ferramentas de programação.'
       }
     ],
   },
@@ -50,6 +61,7 @@ export const projectGroups = [
         name: 'Aqua',
         image: 'grupo/aqua_example.png',
         url: 'https://aqua.michalski.app/',
+        repo: 'https://github.com/AQUA-Monitoring',
         category: 'Plataforma web',
         description:
           'Plataforma de gestão de monitoramento pluviomátrico em Joinville e região, prevendo e analisando em tempo real a ocorrência de eventos climáticos extremos.',
@@ -58,6 +70,7 @@ export const projectGroups = [
         name: 'Portal do Corpo Humano',
         image: 'grupo/pch_example.png',
         url: 'https://front-end-body-human-portal.vercel.app/',
+        repo: 'https://github.com/Portal-Corpo-Humano-s-Team',
         category: 'Educação',
         description:
           'Um portal dedicado ao estudo do corpo humano, unindo desenvolvimento web e conteúdo educativo em um projeto colaborativo.',
@@ -66,6 +79,7 @@ export const projectGroups = [
         name: 'Inceptum',
         image: 'grupo/inceptum_example.png',
         url: 'https://4000.michalski.app/',
+        repo: 'https://github.com/Resenha-Coders-Hackathon',
         category: 'Aplicação web',
         description:
           'Um projeto de gestão de equipes e eventos, reunindo diferentes ideias e aprendizados em uma experiência para a web.',

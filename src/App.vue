@@ -124,12 +124,12 @@ const year = new Date().getFullYear()
     <section id="projetos" class="projects wrap" aria-labelledby="projects-title">
       <div class="section-heading">
         <div>
-          <p class="eyebrow">IDEIAS QUE GANHARAM FORMA</p>
+          <p class="eyebrow">CONHEÇA MEU TRABALHO</p>
           <h2 id="projects-title">Projetos selecionados<span class="coral">.</span></h2>
         </div>
       </div>
       <nav class="project-nav" aria-label="Categorias de projetos">
-        <a href="#pessoais">Pessoais <span>02</span></a
+        <a href="#pessoais">Pessoais <span>04</span></a
         ><a href="#em-grupo">Em grupo <span>03</span></a>
       </nav>
       <section
@@ -171,8 +171,8 @@ const year = new Date().getFullYear()
               }}</a>
             </h4>
             <p>{{ project.description }}</p>
-            <a class="project-link" :href="project.url" target="_blank" rel="noopener noreferrer"
-              >Explorar projeto <span aria-hidden="true">↗</span
+            <a class="project-link" :href="project.repo" target="_blank" rel="noopener noreferrer"
+              >Explorar repositório<span aria-hidden="true">↗</span
               ><span class="sr-only">: {{ project.name }} (nova aba)</span></a
             >
           </div>
