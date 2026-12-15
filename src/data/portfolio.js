@@ -44,7 +44,7 @@ export const projectGroups = [
       },
       {
         name: 'Dataprocessor',
-        image: 'pessoal/footbalhub_example.png',
+        image: 'pessoal/dataprocessor_example.png',
         url:  'https://dataprocessorfrontend.vercel.app/',
         repo: 'https://github.com/vitorandresilva/dataprocessor.git',
         category: 'Aplicação web',
